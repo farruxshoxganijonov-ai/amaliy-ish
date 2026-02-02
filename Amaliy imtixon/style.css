@@ -1,0 +1,47 @@
+table{
+    border-collapse: collapse;
+}
+h1{
+    color: blue;
+}
+.Header{
+    margin: auto;
+    width: 753px;
+    display: flex;
+    flex-direction: column;
+    
+    background-color: blue;
+    text-decoration-color: white;
+    height: 100px;
+    color: white;
+    text-align: center;
+}
+.btn{
+    background-color: blue;
+    color: white;
+    
+}
+#h1{
+    color: white;
+}
+#Experiense{
+    width: 180px;
+}
+.box{
+  
+    
+    width: 50%;
+    background-color: white;
+    
+
+
+}
+.body{
+    background-color: whitesmoke;
+    
+    
+}
+main{
+    display: flex;
+    justify-content: center;
+}
